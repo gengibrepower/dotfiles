@@ -5,7 +5,9 @@ Snacks.setup({
   picker = {
     sources = {
       projects = {
-        projects = { "~/Projects/BairdWire", "~/Projects/dotfiles", "~/Faculdade/AMPS", "~/Faculdade/Merlian" },
+        -- Cada repositório dentro dessas pastas vira um projeto (as que não existirem são ignoradas)
+        dev = { "~/dev", "~/dev/faculdade", "~/Projects", "~/Faculdade" },
+        projects = { "~/dotfiles" },
       },
     },
   },
